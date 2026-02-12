@@ -1,0 +1,41 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.log
+
+# Visual Studio / VS Code / Rider
+.vs/
+.vscode/
+.idea/
+_ReSharper*/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+# Uncomment if you want to ignore packages folder (usually not needed for SDK-style projects)
+# [Pp]ackages/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish / artifacts
+publish/
+artifacts/
+
+# Secrets / local settings
+appsettings.Development.json
+secrets.json
+
+# Mongo (local docker/volume style folders if you create them)
+mongo-data/
